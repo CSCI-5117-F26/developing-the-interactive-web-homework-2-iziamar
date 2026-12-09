@@ -52,7 +52,6 @@
 		min-height: 35rem;
 		margin: 0 auto;
 		padding: clamp(1.5rem, 5vw, 3rem);
-		border-radius: 1rem;
 		background: #e2e0d8;
 	}
 
@@ -73,10 +72,9 @@
 	.status {
 		margin: 0;
 		padding: 0.35rem 0.75rem;
-		border-radius: 999px;
 		background: #246044;
 		color: white;
-		font-size: 0.9rem;
+		font-size: 1rem;
 	}
 
 	.edit-form textarea {

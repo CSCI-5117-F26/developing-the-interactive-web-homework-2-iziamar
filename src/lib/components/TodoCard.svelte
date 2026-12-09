@@ -67,7 +67,6 @@
 		min-height: 35rem;
 		margin: 0 auto;
 		padding: clamp(1.5rem, 5vw, 3rem);
-		border-radius: 1rem;
 		background: #e2e0d8;
 	}
 

@@ -37,6 +37,12 @@
 	}
 
     .pure-menu-link{
+        color: white;
+    }
+
+    .pure-menu-link:hover,
+    .pure-menu-link:focus {
+        background: #035f09;
         color: #ffffff;
     }
 
@@ -56,7 +62,7 @@
 
     .pure-button {
         background: #035f09;
-        color: #b6b6b6;
+        color: #ffffff;
     }
 
 </style>
