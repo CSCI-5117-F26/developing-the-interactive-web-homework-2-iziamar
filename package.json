@@ -30,6 +30,7 @@
 		"@vercel/functions": "^3.12.1",
 		"better-auth": "^1.7.29",
 		"mongodb": "^7.10.0",
+		"purecss": "^3.1.0",
 		"vercel": "^66.2.0"
 	}
 }
