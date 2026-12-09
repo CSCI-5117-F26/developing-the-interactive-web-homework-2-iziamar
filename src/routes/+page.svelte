@@ -14,6 +14,10 @@
 		display: flex;
 		justify-content: center;
 		align-items: center;
+		min-height: 40rem;
+		background:	#e2e0d8;
+	}
+	.card {
 		min-height: 30rem;
 	}
 	h1 {
