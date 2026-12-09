@@ -15,10 +15,5 @@ Please fill out all of the following sections to help us grade your submission:
 
 ## Challenge Task
 
-* I started the challenge task: [yes/no]
-* I completed the challenge task: [yes/no]
-
-
-## Any Extra Notes?
-
-Fill in this with anything else you would like us to know about your submission.
+* I started the challenge task: [no]
+* I completed the challenge task: [no]
