@@ -1,18 +1,39 @@
-<nav> 
+<script lang="ts">
+	import type { PageProps } from './$types';
+	import { enhance } from '$app/forms';
 
-    <a href="/">login</a>
-    <a href="/todos">todo</a>
-    <a href="/done">done</a>
+	let { data, form }: PageProps = $props();
+</script>
 
-</nav>
+<h1>To-dos</h1>
 
-<h1>This is the todo page</h1>
-<p> you need to do all of these things: </p>
+<form method="POST" action="?/add" use:enhance>
+	<input name="text" placeholder="New to-do" required />
+	<button type="submit">Add</button>
+</form>
+{#if form?.error}<p>{form.error}</p>{/if}
 
 <ul>
-
-    <li> you need to do this </li>
-    <li> and this </li>
-    <li> and also this </li>
-
+	{#each data.todos as todo (todo._id.$oid)}
+		<li>
+			<form method="POST" action="?/done" use:enhance style="display: inline">
+				<input type="hidden" name="id" value={todo._id.$oid} />
+				<button type="submit">Done</button>
+			</form>
+			<a class="preview" href="/todo/{todo._id.$oid}">{todo.text}</a>
+		</li>
+	{/each}
 </ul>
+
+<p><a href="/done">done to-dos</a></p>
+
+<style>
+	.preview {
+		display: inline-block;
+		max-width: 30em;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+		vertical-align: bottom;
+	}
+</style>

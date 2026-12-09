@@ -1,10 +1,28 @@
-<nav> 
+<script lang="ts">
+	import type { PageProps } from './$types';
 
-    <a href="/">login</a>
-    <a href="/todos">todo</a>
-    <a href="/done">done</a>
+	let { data }: PageProps = $props();
+</script>
 
-</nav>
+<h1>to-dos that are done</h1>
 
-<h1>This page has all of the completed tasks</h1>
-<p>If you're here the task is done af </p>
+<ul>
+	{#each data.todos as todo (todo._id.$oid)}
+		<li>
+			<a class="preview" href="/todo/{todo._id.$oid}"><s>{todo.text}</s></a>
+		</li>
+	{/each}
+</ul>
+
+<p><a href="/todos">Let's go back to to-dos</a></p>
+
+<style>
+	.preview {
+		display: inline-block;
+		max-width: 30em;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+		vertical-align: bottom;
+	}
+</style>

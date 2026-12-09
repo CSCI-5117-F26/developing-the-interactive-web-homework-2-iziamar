@@ -1,10 +1,6 @@
-<nav> 
+<script lang="ts">
+	import { authClient } from '#lib/auth.client.ts';
+</script>
 
-    <a href="/">login</a>
-    <a href="/todos">todo</a>
-    <a href="/done">done</a>
-
-</nav>
-
-<h1>This is the login page</h1>
-<p>Visit <a href="https://svelte.dev/docs/kit">svelte.dev/docs/kit</a> to read the documentation</p>
+<h1>to-do app</h1>
+<button onclick={() => authClient.signIn.social({ provider: 'github' })}>Log in with GitHub</button>
